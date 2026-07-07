@@ -10,10 +10,10 @@ qu'UN SEUL endroit, pas fouiller tout le code.
 EMBEDDING_MODEL_NAME = "distiluse-base-multilingual-cased-v2"
 
 # Modèle de génération (Groq).
-LLM_MODEL_NAME = "llama-3.3-70b-versatile"
+LLM_MODEL_NAME = "openai/gpt-oss-120b"
 
 # Modèle de modération (famille "safeguard" de Groq).
-MODERATOR_MODEL_NAME = "meta-llama/llama-guard-4-12b"
+MODERATOR_MODEL_NAME = "openai/gpt-oss-safeguard-20b"
 
 # Emplacement de la base vectorielle persistée sur disque.
 VECTOR_DB_PATH = "./chroma_db"
